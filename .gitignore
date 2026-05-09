@@ -1,0 +1,13 @@
+# Never upload your secret keys to GitHub!
+.env
+
+# Node modules (too large, Render installs them automatically)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
